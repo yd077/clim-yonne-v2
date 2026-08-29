@@ -2,5 +2,7 @@
   "name": "Clim'Yonne SAV",
   "description": "Site vitrine pour une entreprise de SAV, dépannage et installation de climatisation dans l'Yonne.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }

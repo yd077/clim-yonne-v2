@@ -37,14 +37,14 @@ export default function Hero() {
           <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row gap-4">
             <a 
               href="#contact" 
-              className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-4 text-sm sm:text-base font-bold rounded-lg text-white bg-orange-500 hover:bg-orange-600 transition-colors uppercase tracking-wider shadow-lg shadow-orange-500/30"
+              className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-4 text-sm sm:text-base font-bold rounded-lg text-white bg-orange-500 hover:bg-orange-600 transition-colors uppercase tracking-wider shadow-lg shadow-orange-500/30 whitespace-nowrap"
             >
               Demander mon devis en 2 min
               <ArrowRight className="ml-2 h-5 w-5 shrink-0" />
             </a>
             <a 
               href="tel:0386123456" 
-              className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-4 text-sm sm:text-base font-bold rounded-lg text-white bg-transparent border-2 border-white hover:bg-white/10 transition-colors uppercase tracking-wider"
+              className="w-full sm:w-auto inline-flex items-center justify-center px-6 sm:px-8 py-4 text-sm sm:text-base font-bold rounded-lg text-white bg-transparent border-2 border-white hover:bg-white/10 transition-colors uppercase tracking-wider whitespace-nowrap"
             >
               <PhoneCall className="mr-2 h-5 w-5 shrink-0" />
               Urgence Dépannage : 03 86 12 34 56
